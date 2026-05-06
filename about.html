@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About | Kazuma Tokuno</title>
+    <meta
+      name="description"
+      content="得能一眞のプロフィール、実績、強み、スキル、専門領域、経歴をまとめたアバウトページ。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Serif+JP:wght@500;700;900&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="about-page">
+    <main class="site-shell about-shell">
+      <header class="site-header" data-reveal>
+        <a class="mobile-brand" href="index.html#top" aria-label="トップへ">
+          <span>Kazuma Tokuno</span>
+          <small>Web Designer / Marketer</small>
+        </a>
+        <nav aria-label="メインナビゲーション">
+          <a href="index.html#top">Home</a>
+          <a class="is-current" href="about.html">About</a>
+          <a href="works.html">Works</a>
+          <a href="service.html">Service</a>
+          <a href="blog.html">Blog</a>
+          <a class="contact-cta" href="contact.html">お問い合わせ <span aria-hidden="true">→</span></a>
+        </nav>
+        <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <span class="mobile-menu-label" aria-hidden="true">☰</span>
+        <button class="theme-toggle" type="button" aria-label="テーマ切り替え">
+          <span class="theme-toggle__sun">☼</span>
+          <span class="theme-toggle__switch"></span>
+        </button>
+      </header>
+
+      <section class="about-hero section-anchor" id="top">
+        <img class="about-hero__bg" src="assets/about-hero-bg.webp" alt="" aria-hidden="true" />
+        <div class="about-hero__content" data-reveal>
+          <p>About Kazuma Tokuno</p>
+          <h1>私について</h1>
+          <a class="outline-link" href="#lead">読み進める <span>→</span></a>
+        </div>
+        <div class="scroll-cue" aria-hidden="true">
+          <span></span>
+          <p>スクロール</p>
+        </div>
+      </section>
+
+      <aside class="profile-rail about-rail" aria-label="プロフィール概要">
+        <div class="profile-rail__inner">
+          <div class="avatar-wrap">
+            <img src="assets/portrait-avatar.webp" alt="得能 一眞のプロフィールイメージ" class="avatar" />
+            <span class="status-dot" aria-hidden="true"></span>
+          </div>
+
+          <div class="rail-name">
+            <p class="jp-name">得能 一眞</p>
+            <p class="en-name">Kazuma Tokuno</p>
+            <p class="role">マーケター・Web制作者</p>
+          </div>
+
+          <dl class="mini-profile">
+            <div>
+              <dt><span aria-hidden="true">●</span>出身地</dt>
+              <dd>広島県, 日本</dd>
+            </div>
+            <div>
+              <dt><span aria-hidden="true">◆</span>誕生日</dt>
+              <dd>2002/11/29</dd>
+            </div>
+            <div>
+              <dt><span aria-hidden="true">▲</span>居住地</dt>
+              <dd>大阪府, 日本</dd>
+            </div>
+          </dl>
+
+          <div class="rail-actions">
+            <a class="button button--primary" href="contact.html">お問い合わせ</a>
+            <a class="button button--ghost" href="#career">経歴を見る</a>
+          </div>
+        </div>
+      </aside>
+
+      <section class="about-lead section-pad section-anchor" id="lead">
+        <div class="about-lead__image" data-reveal>
+          <picture>
+            <source media="(max-width: 880px)" srcset="assets/about-profile-portrait-phone.webp" />
+            <img src="assets/about-profile-portrait.webp" alt="得能 一眞のプロフィールイメージ" />
+          </picture>
+        </div>
+        <article class="about-lead__card" data-reveal>
+          <p class="about-kicker">Profile</p>
+          <h2>得能 一眞<span>（とくのう かずま）</span></h2>
+          <p class="about-role">マーケター・Web制作者</p>
+          <p class="about-separator">---------------------------</p>
+          <p>2002/11/29 (23)<br />日本, 広島県出身<br />大阪在住</p>
+          <p class="about-separator">---------------------------</p>
+          <p>
+            「一人のお客様まで想像して、成果が出るを設計する」を信条に、
+            コーポレートサイト・LPの制作、マーケティング設計、AI活用までを
+            一気通貫で手掛けています。
+          </p>
+        </article>
+      </section>
+
+      <section class="about-section section-pad" id="numbers">
+        <div class="about-section-title" data-reveal>
+          <h2>実績</h2>
+          <span></span>
+          <p>01</p>
+        </div>
+        <div class="about-number-grid">
+          <article class="about-number-card" data-reveal>
+            <strong><span data-count="20">0</span>+</strong>
+            <h3>プロジェクト実績</h3>
+            <p>コーポレートサイト・LP・採用サイトを中心に、半年で20件以上の制作を担当。</p>
+          </article>
+          <article class="about-number-card" data-reveal>
+            <strong>CVR <span data-count="4">0</span>x</strong>
+            <h3>最大改善実績</h3>
+            <p>既存サイトのリニューアルで、問い合わせ率を1%から4%へ改善した実績があります。</p>
+          </article>
+          <article class="about-number-card" data-reveal>
+            <strong><span data-count="1">0</span> week</strong>
+            <h3>最短納品</h3>
+            <p>AIを活用した制作プロセスにより、通常1〜2ヶ月かかる制作を最短1週間で納品可能。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-section section-pad" id="personality">
+        <div class="about-section-title" data-reveal>
+          <h2>性格・趣味</h2>
+          <span></span>
+          <p>02</p>
+        </div>
+        <article class="about-text-card about-text-card--columns" data-reveal>
+          <div>
+            <h3>基本ステータス</h3>
+            <p>MBTI : INTJ(建築家)<br />血液型 : B型</p>
+          </div>
+          <div>
+            <h3>好きなこと</h3>
+            <p>
+              旅と、新しい場所を開拓することが好きで、これまで一人で16カ国を回ってきました。
+              知らない街のカフェに入って、地元の人を眺めながら作業する時間が好きです。
+              日常では、新しくできたレストランをチェックして開拓するのがちょっとした楽しみ。
+              映画・アニメ・ドラマも雑食に観ます。
+            </p>
+          </div>
+          <div>
+            <h3>お笑いが好きです</h3>
+            <p>
+              仕事の合間の息抜きはお笑い番組。「水曜日のダウンタウン」「チャンスの時間」
+              「脱力タイムズ」は必ずチェックしています。
+            </p>
+          </div>
+          <div>
+            <h3>ストレス発散方法</h3>
+            <p>たくさん寝ること、たくさん食べること。シンプルですが、これが一番効きます(笑)</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="about-section section-pad" id="strengths">
+        <div class="about-section-title" data-reveal>
+          <h2>強み・特徴</h2>
+          <span></span>
+          <p>03</p>
+        </div>
+        <div class="about-strengths">
+          <article class="about-strength-card" data-reveal>
+            <p>01</p>
+            <h3>目的から逆算する思考力</h3>
+            <p>
+              Webサイトを「作ること」ではなく「成果を出すこと」をゴールに置いています。
+              言われたものを綺麗に作る制作者ではなく、目的から一緒に考えるパートナーとして伴走します。
+            </p>
+          </article>
+          <article class="about-strength-card" data-reveal>
+            <p>02</p>
+            <h3>N1まで解像度を上げる顧客理解</h3>
+            <p>
+              AI時代でも代替できない「人を深く理解すること」を軸に、実在する一人のお客様まで解像度を上げて設計します。
+            </p>
+          </article>
+          <article class="about-strength-card" data-reveal>
+            <p>03</p>
+            <h3>即レス・誠実さによる伴走</h3>
+            <p>
+              レスポンスの速さと約束を守り切る誠実さを大切にしています。 公開後の改善や追加対応まで相談できる関係性を築きます。
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-section section-pad" id="skills">
+        <div class="about-section-title" data-reveal>
+          <h2>スキル</h2>
+          <span></span>
+          <p>04</p>
+        </div>
+        <div class="about-skill-grid">
+          <article data-reveal><h3>Web制作</h3><p>HTML / CSS / JavaScript<br />WordPress<br />Shopify</p></article>
+          <article data-reveal><h3>デザイン</h3><p>Figma<br />Canva</p></article>
+          <article data-reveal><h3>マーケティング・運用</h3><p>LINE公式アカウント (Lステップ / エルメ)<br />Google Analytics / Search Console</p></article>
+          <article data-reveal><h3>ドキュメント・ナレッジ</h3><p>Notion</p></article>
+          <article data-reveal><h3>AI活用・開発支援</h3><p>ChatGPT / Claude<br />Cursor<br />Claude Code</p></article>
+        </div>
+      </section>
+
+      <section class="about-section section-pad" id="expertise">
+        <div class="about-section-title" data-reveal>
+          <h2>役職・専門領域</h2>
+          <span></span>
+          <p>05</p>
+        </div>
+        <div class="about-expertise-list">
+          <article data-reveal><h3>Webサイト・LP制作</h3><p>コーポレートサイト・採用サイト・LPまで、目的設計からコーディングまで一貫対応。WordPressをメインに、必要に応じて他CMSやノーコードも選定。</p></article>
+          <article data-reveal><h3>マーケティング設計・改善</h3><p>既存サイトのアクセス解析、導線改善、コピーリライト、CVR改善。「作って終わり」にしない伴走支援。</p></article>
+          <article data-reveal><h3>LINE公式アカウント構築・運用</h3><p>集客設計、ステップ配信構築、定期配信代行までを一気通貫で対応。顧客との継続接点づくりとLTV向上に貢献。</p></article>
+          <article data-reveal><h3>SEO・MEO対策</h3><p>SEO記事執筆、サイト内部SEO、Googleビジネスプロフィール最適化。中長期で「検索されて選ばれる」仕組みを構築。</p></article>
+          <article data-reveal><h3>AI活用・業務効率化</h3><p>業務効率化ツール開発、AI導入支援、社内業務へのAI組み込み。Web制作で培ったAI実装スキルを、企業の業務改善にも応用。</p></article>
+          <article data-reveal><h3>越境・海外視点での制作サポート</h3><p>カナダ留学で得た語学力とグローバル感覚を活かし、インバウンド対応サイトや英語版サイトの制作にも対応。</p></article>
+        </div>
+      </section>
+
+      <section class="about-section section-pad section-anchor" id="career">
+        <div class="about-section-title" data-reveal>
+          <h2>経歴</h2>
+          <span></span>
+          <p>06</p>
+        </div>
+        <div class="about-timeline">
+          <article data-reveal><time>2021/04</time><h3>関西大学 入学</h3><p>学業の傍ら、ビジネスや経済に関心を持つ。</p></article>
+          <article data-reveal><time>2023/04</time><h3>休学・カナダ渡航</h3><p>大学3年次に1年間の休学を決意し、カナダへ。現地で英語を学びながら、知人のレストランのSNS運用を手伝ったことが、マーケティングに興味を持つきっかけとなる。</p></article>
+          <article data-reveal><time>2024/04</time><h3>帰国・大学復学</h3></article>
+          <article data-reveal><time>2025/03</time><h3>関西大学 卒業</h3></article>
+          <article data-reveal><time>2025/04</time><h3>Web制作の学習を開始</h3><p>独学でWeb制作のスキルを習得。会社やサービスの「顔」となるホームページを作る仕事に魅力を感じ、この道を選ぶ。</p></article>
+          <article data-reveal><time>2025/10</time><h3>フリーランスとして本格始動</h3><p>大阪を拠点に、フリーランスのWeb制作者として活動を開始。以降、コーポレートサイト・LPを中心に20件以上を担当。</p></article>
+        </div>
+      </section>
+
+      <section class="about-section section-pad" id="vision">
+        <div class="about-section-title" data-reveal>
+          <h2>ビジョン</h2>
+          <span></span>
+          <p>07</p>
+        </div>
+        <article class="about-vision-card" data-reveal>
+          <p>Design for Results</p>
+          <h3>一人のお客様まで想像して、"成果が出る"を設計する。</h3>
+        </article>
+      </section>
+
+      <section class="about-section section-pad" id="greeting">
+        <div class="about-section-title" data-reveal>
+          <h2>ご挨拶</h2>
+          <span></span>
+          <p>08</p>
+        </div>
+        <article class="about-text-card about-greeting" data-reveal>
+          <p>最後までお読みいただき、ありがとうございます。</p>
+          <p>
+            Webサイトは、事業の「顔」であり、お客様との最初の接点です。
+            だからこそ、ただ綺麗に作るのではなく、本当に届けたい人に届くものを、
+            一緒に考えながら作りたい。それが、僕が制作者として大切にしている姿勢です。
+          </p>
+          <p>「何から相談すればいいかわからない」という段階でも構いません。まずは一度、お話を聞かせてください。</p>
+          <p class="about-sign">得能 一眞</p>
+          <a class="button button--primary" href="contact.html">お問い合わせフォームへ</a>
+        </article>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

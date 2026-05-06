@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blog | Kazuma Tokuno</title>
+    <meta
+      name="description"
+      content="初めてのホームページ制作、料金、問い合わせにつながるサイト作り、公開後の保守運用などを初心者向けにわかりやすく解説するブログページ。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Serif+JP:wght@500;700;900&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="blog-page">
+    <main class="site-shell blog-shell">
+      <header class="site-header blog-header" data-reveal>
+        <a class="mobile-brand" href="index.html#top" aria-label="トップへ">
+          <span>Kazuma Tokuno</span>
+          <small>Web Designer / Marketer</small>
+        </a>
+        <nav aria-label="メインナビゲーション">
+          <a href="index.html#top">Home</a>
+          <a href="about.html">About</a>
+          <a href="works.html">Works</a>
+          <a href="service.html">Service</a>
+          <a class="is-current" href="blog.html">Blog</a>
+          <a class="contact-cta" href="contact.html">お問い合わせ <span aria-hidden="true">→</span></a>
+        </nav>
+        <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <span class="mobile-menu-label" aria-hidden="true">☰</span>
+        <button class="theme-toggle" type="button" aria-label="テーマ切り替え">
+          <span class="theme-toggle__sun">☼</span>
+          <span class="theme-toggle__switch"></span>
+        </button>
+      </header>
+
+      <section class="blog-hero section-anchor" id="top">
+        <img class="blog-hero__bg" src="assets/blog-hero.webp" alt="" aria-hidden="true" />
+        <div class="blog-hero__content" data-reveal>
+          <p>Blog</p>
+          <h1>ブログ</h1>
+          <a class="outline-link" href="#new-blog">Home / Blog <span>→</span></a>
+        </div>
+      </section>
+
+      <section class="blog-index section-pad section-anchor" id="new-blog">
+        <div class="about-section-title" data-reveal>
+          <h2>New Blog</h2>
+          <span></span>
+        </div>
+
+        <div class="blog-category-list" aria-label="ブログカテゴリ" data-reveal>
+          <span>初めてのホームページ制作</span>
+          <span>料金・プラン</span>
+          <span>成果につながるサイト作り</span>
+          <span>HPの必要性</span>
+          <span>運用・保守</span>
+        </div>
+
+        <div class="blog-post-grid" data-blog-posts aria-live="polite"></div>
+
+        <template id="blog-post-card-template">
+          <article class="blog-post-card" data-reveal>
+            <a class="blog-post-card__image-link" href="">
+              <img src="" alt="" />
+            </a>
+            <div class="blog-post-card__body">
+              <p class="blog-post-card__category"></p>
+              <h3><a href=""></a></h3>
+              <p class="blog-post-card__excerpt"></p>
+              <a class="blog-post-card__readmore" href="">もっと読む <span>→</span></a>
+              <div class="blog-post-card__meta">
+                <time datetime=""></time>
+                <span>・</span>
+                <p>Kazuma Tokuno</p>
+              </div>
+            </div>
+          </article>
+        </template>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+      // WordPress 依存を廃止し、静的HTML記事（post/*.html）を一覧表示する。
+      const posts = [
+        {
+          title: "初めてホームページを作る前に決めておきたいこと",
+          category: "初めてのホームページ制作",
+          excerpt: "目的・ターゲット・問い合わせ内容・掲載素材・予算感など、相談前に整理しておくと安心なことを解説します。",
+          date: "2026-04-27",
+          featuredImage: "assets/blog-articles/before-homepage.webp",
+          url: "post/before-homepage.html",
+        },
+        {
+          title: "安いホームページ制作で失敗しないためのポイント",
+          category: "料金・プラン",
+          excerpt: "低価格で依頼するときに、スマホ対応・修正回数・公開後の管理など確認すべき項目をまとめました。",
+          date: "2026-04-26",
+          featuredImage: "assets/blog-articles/cheap-homepage.webp",
+          url: "post/cheap-homepage.html",
+        },
+        {
+          title: "問い合わせにつながるホームページに必要な項目",
+          category: "成果につながるサイト作り",
+          excerpt: "サービス内容、料金目安、実績、FAQ、問い合わせボタンなど、相談につながる情報設計を解説します。",
+          date: "2026-04-25",
+          featuredImage: "assets/blog-articles/inquiry-homepage.webp",
+          url: "post/inquiry-homepage.html",
+        },
+        {
+          title: "ホームページは本当に必要？小さな事業でも持つメリット",
+          category: "HPの必要性",
+          excerpt: "SNSや紹介の受け皿、信頼確認、営業資料としての役割など、小さな事業がHPを持つ意味を整理します。",
+          date: "2026-04-24",
+          featuredImage: "assets/blog-articles/small-business-homepage.webp",
+          url: "post/small-business-homepage.html",
+        },
+        {
+          title: "ホームページ制作の費用はなぜこんなに差があるのか？",
+          category: "料金・費用",
+          excerpt: "ページ数、デザイン、WordPress、原稿・写真、SEO、フォーム、保守など、価格差が出る理由を解説します。",
+          date: "2026-04-23",
+          featuredImage: "assets/blog-articles/homepage-cost-difference.webp",
+          url: "post/homepage-cost-difference.html",
+        },
+        {
+          title: "ホームページは公開後の管理も大切です",
+          category: "運用・保守",
+          excerpt: "WordPress更新、SSL、サーバー、ドメイン、セキュリティ、情報更新など公開後に見るべき項目をまとめました。",
+          date: "2026-04-22",
+          featuredImage: "assets/blog-articles/website-maintenance.webp",
+          url: "post/website-maintenance.html",
+        },
+      ];
+
+      const formatPostDate = (dateString) => {
+        const date = new Date(`${dateString}T00:00:00`);
+        if (Number.isNaN(date.getTime())) return dateString;
+        return new Intl.DateTimeFormat("ja-JP", {
+          year: "numeric",
+          month: "long",
+          day: "numeric",
+        }).format(date);
+      };
+
+      const renderBlogPosts = (posts) => {
+        const grid = document.querySelector("[data-blog-posts]");
+        const template = document.querySelector("#blog-post-card-template");
+        if (!grid || !template) return;
+
+        grid.replaceChildren();
+
+        posts
+          .slice()
+          .sort((a, b) => new Date(b.date) - new Date(a.date))
+          .forEach((post) => {
+            const card = template.content.firstElementChild.cloneNode(true);
+            const imageLink = card.querySelector(".blog-post-card__image-link");
+            const image = card.querySelector("img");
+            const titleLinks = card.querySelectorAll("h3 a, .blog-post-card__readmore");
+            const category = card.querySelector(".blog-post-card__category");
+            const excerpt = card.querySelector(".blog-post-card__excerpt");
+            const time = card.querySelector("time");
+
+            imageLink.href = post.url;
+            image.src = post.featuredImage;
+            image.alt = post.title;
+            titleLinks.forEach((link) => {
+              link.href = post.url;
+            });
+            card.querySelector("h3 a").textContent = post.title;
+            category.textContent = post.category;
+            excerpt.textContent = post.excerpt;
+            time.dateTime = post.date;
+            time.textContent = formatPostDate(post.date);
+            card.classList.add("is-visible");
+            grid.append(card);
+          });
+      };
+
+      renderBlogPosts(posts);
+    </script>
+  </body>
+</html>

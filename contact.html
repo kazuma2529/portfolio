@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact | Kazuma Tokuno</title>
+    <meta
+      name="description"
+      content="Web制作・マーケティング設計・AI活用に関するお問い合わせページ。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Serif+JP:wght@500;700;900&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="contact-page">
+    <main class="site-shell contact-shell">
+      <header class="site-header contact-header" data-reveal>
+        <a class="mobile-brand" href="index.html#top" aria-label="トップへ">
+          <span>Kazuma Tokuno</span>
+          <small>Web Designer / Marketer</small>
+        </a>
+        <nav aria-label="メインナビゲーション">
+          <a href="index.html#top">Home</a>
+          <a href="about.html">About</a>
+          <a href="works.html">Works</a>
+          <a href="service.html">Service</a>
+          <a href="blog.html">Blog</a>
+          <a class="is-current contact-cta" href="contact.html"
+            >お問い合わせ <span aria-hidden="true">→</span></a
+          >
+        </nav>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="メニューを開く"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <span class="mobile-menu-label" aria-hidden="true">☰</span>
+        <button class="theme-toggle" type="button" aria-label="テーマ切り替え">
+          <span class="theme-toggle__sun">☼</span>
+          <span class="theme-toggle__switch"></span>
+        </button>
+      </header>
+
+      <section class="contact-hero section-anchor" id="top">
+        <img
+          class="contact-hero__bg"
+          src="assets/contact-hero.webp"
+          alt=""
+          aria-hidden="true"
+        />
+        <div class="contact-hero__content" data-reveal>
+          <p>Contact</p>
+          <h1>お問い合わせ</h1>
+          <a class="outline-link" href="#mail-contact"
+            >Home / Contact <span>→</span></a
+          >
+        </div>
+      </section>
+
+      <section
+        class="contact-form-section section-pad section-anchor"
+        id="mail-contact"
+      >
+        <div class="about-section-title" data-reveal>
+          <h2>メールでのお問い合わせ</h2>
+          <span></span>
+        </div>
+
+        <div class="contact-form-panel" data-reveal>
+          <div class="cf7-design-system">
+            <div class="wpcf7" id="contactFormRoot">
+              <form class="wpcf7-form" id="contactForm" novalidate>
+                <p>
+                  <label>
+                    <span class="form-label"
+                      >お名前
+                      <span class="form-required" aria-hidden="true"
+                        >*</span
+                      ></span
+                    >
+                    <span class="wpcf7-form-control-wrap">
+                      <input
+                        name="name"
+                        type="text"
+                        autocomplete="name"
+                        placeholder="山田 太郎"
+                        required
+                      />
+                    </span>
+                  </label>
+                </p>
+                <p>
+                  <label>
+                    <span class="form-label"
+                      >メールアドレス
+                      <span class="form-required" aria-hidden="true"
+                        >*</span
+                      ></span
+                    >
+                    <span class="wpcf7-form-control-wrap">
+                      <input
+                        name="email"
+                        type="email"
+                        autocomplete="email"
+                        placeholder="例）example@gmail.com"
+                        inputmode="email"
+                        required
+                      />
+                    </span>
+                  </label>
+                </p>
+                <p>
+                  <label>
+                    <span class="form-label"
+                      >ご相談の種類
+                      <span class="form-required" aria-hidden="true"
+                        >*</span
+                      ></span
+                    >
+                    <span class="wpcf7-form-control-wrap">
+                      <span style="display: grid; gap: 10px; padding-top: 8px">
+                        <label
+                          style="display: flex; gap: 10px; align-items: center"
+                        >
+                          <input
+                            type="checkbox"
+                            name="consultation"
+                            value="コーポレートサイトの新規制作"
+                          />
+                          <span>コーポレートサイトの新規制作</span>
+                        </label>
+                        <label
+                          style="display: flex; gap: 10px; align-items: center"
+                        >
+                          <input
+                            type="checkbox"
+                            name="consultation"
+                            value="既存サイトの改善・修正"
+                          />
+                          <span>既存サイトの改善・修正</span>
+                        </label>
+                        <label
+                          style="display: flex; gap: 10px; align-items: center"
+                        >
+                          <input
+                            type="checkbox"
+                            name="consultation"
+                            value="SEO・MEO対策"
+                          />
+                          <span>SEO・MEO対策</span>
+                        </label>
+                        <label
+                          style="display: flex; gap: 10px; align-items: center"
+                        >
+                          <input
+                            type="checkbox"
+                            name="consultation"
+                            value="その他・まだ決まっていない"
+                          />
+                          <span>その他・まだ決まっていない</span>
+                        </label>
+                      </span>
+                    </span>
+                  </label>
+                </p>
+                <p>
+                  <label>
+                    <span class="form-label"
+                      >ご予算の目安
+                      <span class="form-required" aria-hidden="true"
+                        >*</span
+                      ></span
+                    >
+                    <span class="wpcf7-form-control-wrap">
+                      <span style="display: grid; gap: 10px; padding-top: 8px">
+                        <label
+                          style="display: flex; gap: 10px; align-items: center"
+                        >
+                          <input type="radio" name="budget" value="〜10万円" />
+                          <span>〜10万円</span>
+                        </label>
+                        <label
+                          style="display: flex; gap: 10px; align-items: center"
+                        >
+                          <input
+                            type="radio"
+                            name="budget"
+                            value="10万円〜30万円"
+                          />
+                          <span>10万円〜30万円</span>
+                        </label>
+                        <label
+                          style="display: flex; gap: 10px; align-items: center"
+                        >
+                          <input
+                            type="radio"
+                            name="budget"
+                            value="30万円〜50万円"
+                          />
+                          <span>30万円〜50万円</span>
+                        </label>
+                        <label
+                          style="display: flex; gap: 10px; align-items: center"
+                        >
+                          <input
+                            type="radio"
+                            name="budget"
+                            value="50万円〜100万円"
+                          />
+                          <span>50万円〜100万円</span>
+                        </label>
+                        <label
+                          style="display: flex; gap: 10px; align-items: center"
+                        >
+                          <input
+                            type="radio"
+                            name="budget"
+                            value="まだ決まっていない・相談したい"
+                          />
+                          <span>まだ決まっていない・相談したい</span>
+                        </label>
+                      </span>
+                    </span>
+                  </label>
+                </p>
+                <p>
+                  <label>
+                    <span class="form-label"
+                      >希望納期
+                      <span class="form-required" aria-hidden="true"
+                        >*</span
+                      ></span
+                    >
+                    <span class="wpcf7-form-control-wrap">
+                      <span style="display: grid; gap: 10px; padding-top: 8px">
+                        <label
+                          style="display: flex; gap: 10px; align-items: center"
+                        >
+                          <input
+                            type="radio"
+                            name="deadline"
+                            value="2週間以内"
+                          />
+                          <span>2週間以内</span>
+                        </label>
+                        <label
+                          style="display: flex; gap: 10px; align-items: center"
+                        >
+                          <input
+                            type="radio"
+                            name="deadline"
+                            value="1ヶ月以内(お急ぎ)"
+                          />
+                          <span>1ヶ月以内(お急ぎ)</span>
+                        </label>
+                        <label
+                          style="display: flex; gap: 10px; align-items: center"
+                        >
+                          <input
+                            type="radio"
+                            name="deadline"
+                            value="2〜3ヶ月以内"
+                          />
+                          <span>2〜3ヶ月以内</span>
+                        </label>
+                        <label
+                          style="display: flex; gap: 10px; align-items: center"
+                        >
+                          <input
+                            type="radio"
+                            name="deadline"
+                            value="特に決まっていない"
+                          />
+                          <span>特に決まっていない</span>
+                        </label>
+                      </span>
+                    </span>
+                  </label>
+                </p>
+                <p>
+                  <label>
+                    お問い合わせ内容（任意）
+                    <span class="wpcf7-form-control-wrap">
+                      <textarea
+                        name="details"
+                        placeholder="より詳しくご相談内容を書きたい方はこちらにご記入ください。"
+                      ></textarea>
+                    </span>
+                  </label>
+                </p>
+
+                <p>
+                  <button type="submit">
+                    送信する
+                    <span class="wpcf7-spinner" aria-hidden="true" hidden
+                      >…</span
+                    >
+                  </button>
+                </p>
+
+                <div
+                  class="wpcf7-response-output"
+                  role="status"
+                  aria-live="polite"
+                  hidden
+                ></div>
+              </form>
+
+              <!-- CORS不要でGASへ送れるように、hidden iframe でPOSTする -->
+              <iframe
+                name="contactFormTarget"
+                title="contact submit target"
+                hidden
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+      // GAS WebアプリURLをここに設定（デプロイ後のURLに置き換えてください）
+      const GAS_WEB_APP_URL =
+        "https://script.google.com/macros/s/AKfycbyM1tygobYINVYFgNhDnCI211kl__MQPgKByiTCKycRrE6QgncXoWXoEpaNL0s3jvEO/exec";
+
+      const form = document.querySelector("#contactForm");
+      const responseEl = form?.querySelector(".wpcf7-response-output");
+      const spinner = form?.querySelector(".wpcf7-spinner");
+      const submitButton = form?.querySelector('button[type="submit"]');
+      const iframe = document.querySelector('iframe[name="contactFormTarget"]');
+
+      const setResponse = (message) => {
+        if (!responseEl) return;
+        responseEl.hidden = false;
+        responseEl.textContent = message;
+      };
+
+      const setSubmitting = (isSubmitting) => {
+        if (submitButton) submitButton.disabled = isSubmitting;
+        if (spinner) spinner.hidden = !isSubmitting;
+      };
+
+      const toFormData = (formElement) => {
+        const fd = new FormData(formElement);
+        fd.append("page", window.location.href);
+        fd.append("submittedAt", new Date().toISOString());
+        return fd;
+      };
+
+      if (form && iframe) {
+        // iframeのloadは「成功/失敗の区別」ができないため、送信完了通知として扱う
+        iframe.addEventListener("load", () => {
+          setSubmitting(false);
+          setResponse("送信を受け付けました。通常24時間以内にご返信します。");
+          form.reset();
+        });
+
+        form.addEventListener("submit", (event) => {
+          event.preventDefault();
+
+          if (
+            !GAS_WEB_APP_URL ||
+            GAS_WEB_APP_URL.includes("PASTE_YOUR_GAS_WEB_APP_URL_HERE")
+          ) {
+            setResponse("送信先が未設定です（GASのURLを設定してください）。");
+            return;
+          }
+
+          const requiredText = ["name", "email"];
+          for (const name of requiredText) {
+            const el = form.elements?.namedItem?.(name);
+            const value = typeof el?.value === "string" ? el.value.trim() : "";
+            if (!value) {
+              setResponse("必須項目を入力してください。");
+              el?.focus?.();
+              return;
+            }
+          }
+
+          const consultationChecked =
+            form.querySelectorAll('input[name="consultation"]:checked').length >
+            0;
+          if (!consultationChecked) {
+            setResponse("「ご相談の種類」を1つ以上選択してください。");
+            form.querySelector('input[name="consultation"]')?.focus?.();
+            return;
+          }
+
+          const budgetChecked = form.querySelector(
+            'input[name="budget"]:checked',
+          );
+          if (!budgetChecked) {
+            setResponse("「ご予算の目安」を選択してください。");
+            form.querySelector('input[name="budget"]')?.focus?.();
+            return;
+          }
+
+          const deadlineChecked = form.querySelector(
+            'input[name="deadline"]:checked',
+          );
+          if (!deadlineChecked) {
+            setResponse("「希望納期」を選択してください。");
+            form.querySelector('input[name="deadline"]')?.focus?.();
+            return;
+          }
+
+          setSubmitting(true);
+          setResponse("");
+
+          // クロスオリジンでも送れるように、通常のフォームPOSTを使う（fetchではなく）
+          form.action = GAS_WEB_APP_URL;
+          form.method = "POST";
+          form.target = "contactFormTarget";
+          // GAS側で e.parameter として受け取りやすい形式に揃える
+          form.enctype = "application/x-www-form-urlencoded";
+
+          const fd = toFormData(form);
+
+          // iframeに送るために一時formを作る
+          const temp = document.createElement("form");
+          temp.action = form.action;
+          temp.method = "POST";
+          temp.target = form.target;
+          temp.enctype = form.enctype;
+          temp.style.display = "none";
+
+          for (const [key, value] of fd.entries()) {
+            const input = document.createElement("input");
+            input.type = "hidden";
+            input.name = key;
+            input.value = String(value);
+            temp.appendChild(input);
+          }
+
+          document.body.appendChild(temp);
+          temp.submit();
+          temp.remove();
+        });
+      }
+    </script>
+  </body>
+</html>

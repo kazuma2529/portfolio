@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Works | Kazuma Tokuno</title>
+    <meta
+      name="description"
+      content="得能一眞のホームページ制作・LP制作などの制作実績をまとめたWorksページ。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Serif+JP:wght@500;700;900&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="works-page">
+    <main class="site-shell works-shell">
+      <header class="site-header works-header" data-reveal>
+        <a class="mobile-brand" href="index.html#top" aria-label="トップへ">
+          <span>Kazuma Tokuno</span>
+          <small>Web Designer / Marketer</small>
+        </a>
+        <nav aria-label="メインナビゲーション">
+          <a href="index.html#top">Home</a>
+          <a href="about.html">About</a>
+          <a class="is-current" href="works.html">Works</a>
+          <a href="service.html">Service</a>
+          <a href="blog.html">Blog</a>
+          <a class="contact-cta" href="contact.html">お問い合わせ <span aria-hidden="true">→</span></a>
+        </nav>
+        <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <span class="mobile-menu-label" aria-hidden="true">☰</span>
+        <button class="theme-toggle" type="button" aria-label="テーマ切り替え">
+          <span class="theme-toggle__sun">☼</span>
+          <span class="theme-toggle__switch"></span>
+        </button>
+      </header>
+
+      <section class="works-hero section-anchor" id="top">
+        <img class="works-hero__bg" src="assets/works-hero.webp" alt="" aria-hidden="true" />
+        <div class="works-hero__content" data-reveal>
+          <p>Works</p>
+          <h1>制作実績</h1>
+          <a class="outline-link" href="#homepage-works">Home / Works <span>→</span></a>
+        </div>
+      </section>
+
+      <section class="works-index section-pad section-anchor" id="homepage-works">
+        <div class="about-section-title" data-reveal>
+          <h2>ホームページ制作</h2>
+          <span></span>
+          <p>HP制作</p>
+        </div>
+
+        <div class="portfolio-work-grid" data-works-grid aria-live="polite"></div>
+
+        <template id="portfolio-work-template">
+          <article class="portfolio-work-card" data-reveal>
+            <a class="portfolio-work-card__link" href="" aria-label="">
+              <img src="" alt="" />
+              <div class="portfolio-work-card__panel" aria-hidden="true">
+                <div>
+                  <p class="portfolio-work-card__category"></p>
+                  <h3></h3>
+                </div>
+                <span class="portfolio-work-card__visit">見る</span>
+              </div>
+            </a>
+          </article>
+        </template>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+      /*
+       * 新しい実績はこの配列の先頭に追加してください。
+       * image: assets内の画像パス / url: 公開URL / title: 会社名・屋号 / category: 種別
+       */
+      const worksProjects = [
+        {
+          title: "Cafe Lumiere 様",
+          category: "ブランドサイト / カフェ",
+          image: "assets/works-cafe.webp",
+          url: "https://kazuma2529.github.io/cafe/",
+          objectFit: "contain",
+          objectPosition: "center",
+          reservePanelSpace: true,
+        },
+        {
+          title: "SHIORI COFFEE 様",
+          category: "ブランドサイト / ブックカフェ",
+          image: "assets/shiori-coffee.webp",
+          url: "https://kazuma2529.github.io/shiori-coffee/",
+          objectFit: "contain",
+          objectPosition: "center",
+          reservePanelSpace: true,
+        },
+        {
+          title: "株式会社茜苺園 様",
+          category: "コーポレートサイト / 農園",
+          image: "assets/works-akane-berry.webp",
+          url: "https://kazuma2529.github.io/itigo-firm/index.html",
+          objectFit: "contain",
+          objectPosition: "center",
+          reservePanelSpace: true,
+        },
+      ];
+
+      const renderWorks = (projects) => {
+        const grid = document.querySelector("[data-works-grid]");
+        const template = document.querySelector("#portfolio-work-template");
+        if (!grid || !template) return;
+
+        grid.replaceChildren();
+
+        projects.forEach((project, index) => {
+          const card = template.content.firstElementChild.cloneNode(true);
+          const link = card.querySelector(".portfolio-work-card__link");
+          const image = card.querySelector("img");
+          const category = card.querySelector(".portfolio-work-card__category");
+          const title = card.querySelector("h3");
+
+          link.href = project.url || "#";
+          link.setAttribute("aria-label", `${project.title}の制作実績を見る`);
+          if (project.url && project.url !== "#") {
+            link.target = "_blank";
+            link.rel = "noopener";
+          } else {
+            link.addEventListener("click", (event) => event.preventDefault());
+          }
+          image.src = project.image;
+          image.alt = `${project.title}の制作実績`;
+          image.style.objectFit = project.objectFit || "cover";
+          image.style.objectPosition = project.objectPosition || ["center", "35% center", "68% center", "right center"][index % 4];
+          if (project.reservePanelSpace) {
+            image.style.height = "calc(100% - 108px)";
+            image.style.minHeight = "0";
+          }
+          category.textContent = project.category;
+          title.textContent = project.title;
+          card.classList.add("is-visible");
+          grid.append(card);
+        });
+      };
+
+      renderWorks(worksProjects);
+    </script>
+  </body>
+</html>
